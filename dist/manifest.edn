@@ -1,0 +1,1 @@
+{:id :net-navi, :name "NetNavi PET & NetBattle", :description "Customizable Mega Man Battle Network NetNavi AI companion (autonomous heartbeat, composer assist, NaviCust 5x5) + 3x6 NetBattling.", :version "1.2.1", :path "plugin.edn?v=1.2.1", :theme-url "net-navi.css?v=1.2.1", :external-scripts []}
